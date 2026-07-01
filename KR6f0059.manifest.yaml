@@ -1,0 +1,133 @@
+canonical_identifier: bkk:krp/KR6f0059/v1
+canonical_location: https://kanripo.org/bkk/KR6f0059/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 勝鬘經疏義私鈔
+  identifiers:
+    alt_id:
+    - X19n0353
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X19/X19n0353.xml
+    old_id: X19n0353
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0059_000.yaml, hash: 'sha256:bc3431b30b2f87bc2c474c95bd7d4c3ed5afd78cd8d72980ddf7192fc8ba0874'}
+  - {seq: 1, filename: KR6f0059_001.yaml, hash: 'sha256:a5b6381e1a49d2f0aa36f59d08eb79eeab280b98d95a9df9061d3c05e6ea3ead'}
+  - {seq: 2, filename: KR6f0059_002.yaml, hash: 'sha256:402fcf6d0d0380cfbcddfe8b831896f6affd59adfe6c1b9ee0ccb3c4f84119bc'}
+  - {seq: 3, filename: KR6f0059_003.yaml, hash: 'sha256:ae719d40acb190c3826ce632477ca0f01297db21feadb3e4876c53e807e228c6'}
+  - {seq: 4, filename: KR6f0059_004.yaml, hash: 'sha256:1fd6bc67295d336a59e1589c4a27fbc8bc079cd46ea673040a4a4424e7cd2bb3'}
+  - {seq: 5, filename: KR6f0059_005.yaml, hash: 'sha256:4d3d1aa8e17a560d1f685bc9b386f5f136c19116984a5398698c178aed925b36'}
+  - {seq: 6, filename: KR6f0059_006.yaml, hash: 'sha256:40c239e4a2b949104581461dbd82e0449ac82ed9420ee46567acedf1742c4955'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6f0059_000.markers.yaml, hash: 'sha256:248ff4ddee526698e70c84bacfb71c6099612b2a4608eb8f43b501bf130315d8'}
+  - {seq: 1, role: markers, filename: assets/KR6f0059_001.markers.yaml, hash: 'sha256:01679c7060a850f0cd4dcfa331d701df3699aa662384f915dd503e5a3079114d'}
+  - {seq: 2, role: markers, filename: assets/KR6f0059_002.markers.yaml, hash: 'sha256:4ede127a23ee00b46a121602cfffd3afaf3f66ad8814791a3ff95595d0ebaecf'}
+  - {seq: 3, role: markers, filename: assets/KR6f0059_003.markers.yaml, hash: 'sha256:d18eb199e3bc95d30cb338e8d4a2c36d1fd74d86ad22a361debc252b5c1d7346'}
+  - {seq: 4, role: markers, filename: assets/KR6f0059_004.markers.yaml, hash: 'sha256:d8f12616569b6b97e49d6907f9fa5d5d8c5fc8ed54155c54f2d4b2cab1555d57'}
+  - {seq: 5, role: markers, filename: assets/KR6f0059_005.markers.yaml, hash: 'sha256:d41d747aae0b39d745d49c648511f17021620ae335067af670a4aaad16dd5ead'}
+  - {seq: 6, role: markers, filename: assets/KR6f0059_006.markers.yaml, hash: 'sha256:a733fbb6f07b336a09de36b125d14c44a29d89ad6a3ef6af3e15c227e479a7b6'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6f0059_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6f0059_X_000-mulu-2
+    span:
+    - front
+    - 154
+    - 154
+  label: 勝鬘經疏義私鈔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6f0059_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13954
+  label: 勝鬘經疏義私鈔卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6f0059_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 10903
+  label: 勝鬘經疏義私鈔卷之二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6f0059_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 8611
+  label: 勝鬘經疏義私鈔卷之三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6f0059_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 10652
+  label: 勝鬘經疏義私鈔卷之四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6f0059_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 8940
+  label: 勝鬘經疏義私鈔卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6f0059_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 6724
+  label: 勝鬘經疏義私鈔卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6f0059_X_006-mulu-1
+    span:
+    - body
+    - 6376
+    - 6376
+  label: No. 353-A
+  type: mulu
+  level: 1
+hash: sha256:f0174e324b5c483c7707304281d7dcb47f28f07c88c2c3feda0364ab0538713d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

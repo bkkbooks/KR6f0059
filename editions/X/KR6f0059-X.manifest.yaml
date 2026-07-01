@@ -1,0 +1,128 @@
+canonical_identifier: bkk:krp/KR6f0059/X/v1
+canonical_location: https://kanripo.org/bkk/KR6f0059/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 勝鬘經疏義私鈔
+  identifiers:
+    krp: KR6f0059
+    cbeta: X19n0353
+    cbeta_old_id: X19n0353
+    authorityid: CA0003002
+    json_key: X0353
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X19/X19n0353.xml
+    old_id: X19n0353
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0059_000-X.yaml, hash: 'sha256:fb0f2ab7b791f48353b032e7fc2cba6f598e2cb0d4bdf07e940418358a4d522a'}
+  - {seq: 1, filename: KR6f0059_001-X.yaml, hash: 'sha256:095484fb596584c4cb722e590e715f702edaae13872b3050f3977c79685f1800'}
+  - {seq: 2, filename: KR6f0059_002-X.yaml, hash: 'sha256:2ecf972216aaaa0330e3ca5a1487717f90af7dfa159818d1f1dddec15e65f6af'}
+  - {seq: 3, filename: KR6f0059_003-X.yaml, hash: 'sha256:e519613ec764ff6aa77072a26be5dad9fbdb9bc1163e5b1294bdb38c11b9dfbe'}
+  - {seq: 4, filename: KR6f0059_004-X.yaml, hash: 'sha256:af1f6fc1f8a613ba47f6b231a6d2ea39d40c1f005822203193d8a73ac35aa26e'}
+  - {seq: 5, filename: KR6f0059_005-X.yaml, hash: 'sha256:dc239ab37a61d3f9392252e9b8a656a01459ba97ea72a084f851664735f77ffa'}
+  - {seq: 6, filename: KR6f0059_006-X.yaml, hash: 'sha256:4e4d92786d61d5c297e747408411108a1cf18135e6b7816b6d9e24d4f4d3ead5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6f0059_000-X.markers.yaml, hash: 'sha256:289f0201bb24360de13c6f60d53ddf991cf424d9d0828bc264fd25ea60bf399a'}
+  - {seq: 1, role: markers, filename: assets/KR6f0059_001-X.markers.yaml, hash: 'sha256:5cf58ba63d91ede444e98e48229726c590469333449ad14595706dc32a45c981'}
+  - {seq: 2, role: markers, filename: assets/KR6f0059_002-X.markers.yaml, hash: 'sha256:a3c992246f42fc6b54f76e50b6971cc57320b57906759cc76f826c3e309bd4ec'}
+  - {seq: 3, role: markers, filename: assets/KR6f0059_003-X.markers.yaml, hash: 'sha256:5da0de09ef1e588bf6e9513ad17ceb1446a6d73cf9cead1f912d5e8b58a25ea0'}
+  - {seq: 4, role: markers, filename: assets/KR6f0059_004-X.markers.yaml, hash: 'sha256:92be0b98f0da0490a543a8928015c6681f19fc316444f71875b48098eebdce91'}
+  - {seq: 5, role: markers, filename: assets/KR6f0059_005-X.markers.yaml, hash: 'sha256:a6d3f570f122b16fa31ded3993dda303e8636adb19a1ae511fdeb96c9eb1512a'}
+  - {seq: 6, role: markers, filename: assets/KR6f0059_006-X.markers.yaml, hash: 'sha256:e88e0fd75d632d82d7651e62d1cd5e6f929bb5c23bfc8e23bee1d76c641d03f5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6f0059_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6f0059_X_000-mulu-2
+    span:
+    - front
+    - 154
+    - 154
+  label: 勝鬘經疏義私鈔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6f0059_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13954
+  label: 勝鬘經疏義私鈔卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6f0059_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 10903
+  label: 勝鬘經疏義私鈔卷之二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6f0059_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 8611
+  label: 勝鬘經疏義私鈔卷之三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6f0059_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 10652
+  label: 勝鬘經疏義私鈔卷之四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6f0059_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 8940
+  label: 勝鬘經疏義私鈔卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6f0059_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 6724
+  label: 勝鬘經疏義私鈔卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6f0059_X_006-mulu-1
+    span:
+    - body
+    - 6376
+    - 6376
+  label: No. 353-A
+  type: mulu
+  level: 1
+hash: sha256:1bb822f9bd4a9716043abac34db78c81491aa2fd4531db63cd4c4c0133fc6737
