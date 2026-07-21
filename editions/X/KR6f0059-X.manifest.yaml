@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6f0059_000-X.yaml, hash: 'sha256:fb0f2ab7b791f48353b032e7fc2cba6f598e2cb0d4bdf07e940418358a4d522a'}
+  - {seq: 0, filename: KR6f0059_000-X.yaml, hash: 'sha256:f33bad0c4f804e17a11e7cb26cf3ea5a008ce3cb7d5b1bdb5531fbb6e6b91946'}
   - {seq: 1, filename: KR6f0059_001-X.yaml, hash: 'sha256:095484fb596584c4cb722e590e715f702edaae13872b3050f3977c79685f1800'}
   - {seq: 2, filename: KR6f0059_002-X.yaml, hash: 'sha256:2ecf972216aaaa0330e3ca5a1487717f90af7dfa159818d1f1dddec15e65f6af'}
   - {seq: 3, filename: KR6f0059_003-X.yaml, hash: 'sha256:e519613ec764ff6aa77072a26be5dad9fbdb9bc1163e5b1294bdb38c11b9dfbe'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 5, filename: KR6f0059_005-X.yaml, hash: 'sha256:dc239ab37a61d3f9392252e9b8a656a01459ba97ea72a084f851664735f77ffa'}
   - {seq: 6, filename: KR6f0059_006-X.yaml, hash: 'sha256:4e4d92786d61d5c297e747408411108a1cf18135e6b7816b6d9e24d4f4d3ead5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6f0059_000-X.markers.yaml, hash: 'sha256:289f0201bb24360de13c6f60d53ddf991cf424d9d0828bc264fd25ea60bf399a'}
+  - {seq: 0, role: markers, filename: assets/KR6f0059_000-X.markers.yaml, hash: 'sha256:a08c3c88947a2d20286b68ca53ad6f59a7039454e3663f44fc0c8e70540ba971'}
   - {seq: 1, role: markers, filename: assets/KR6f0059_001-X.markers.yaml, hash: 'sha256:5cf58ba63d91ede444e98e48229726c590469333449ad14595706dc32a45c981'}
   - {seq: 2, role: markers, filename: assets/KR6f0059_002-X.markers.yaml, hash: 'sha256:a3c992246f42fc6b54f76e50b6971cc57320b57906759cc76f826c3e309bd4ec'}
   - {seq: 3, role: markers, filename: assets/KR6f0059_003-X.markers.yaml, hash: 'sha256:5da0de09ef1e588bf6e9513ad17ceb1446a6d73cf9cead1f912d5e8b58a25ea0'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6f0059_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 目次
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6f0059_X_000-mulu-2
     span:
-    - front
+    - body
     - 154
     - 154
   label: 勝鬘經疏義私鈔
@@ -125,4 +125,4 @@ table_of_contents:
   label: No. 353-A
   type: mulu
   level: 1
-hash: sha256:1bb822f9bd4a9716043abac34db78c81491aa2fd4531db63cd4c4c0133fc6737
+hash: sha256:7e126440a354ffca7b88b7243c7441631446c15fcf2226c8aa5d7be15e1580d8

@@ -1,14 +1,11 @@
 canonical_identifier: bkk:krp/KR6f0059/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 勝鬘經疏義私鈔目次卷之一嘆如來真實功德章第一十大受章第二卷之二十大受章之餘三大願章第三攝受正法章第四卷之三攝受正法章之餘一乘章第五卷之四一乘章之餘卷之五無邊聖諦章第六如來藏章第七法身章第八空義隱覆章第九一諦章第十一依章第十一卷之六顛倒真實章第十二自性清淨章第十三真子章第十四勝鬘章第十五䟦勝鬘經疏義私鈔目次終
   hash: sha256:9c8e3d4702b99f4ecadfacdd360c11452d147eba9187af32c28c5fc97e2c4e8d
   markers:
   - {type: 其他, offset: 0, content: 目次, id: KR6f0059_X_000-mulu-1, level: '1'}
   - {type: 其他, offset: 154, content: 勝鬘經疏義私鈔, id: KR6f0059_X_000-mulu-2, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 勝鬘經疏義私鈔
   edition:
@@ -17,4 +14,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X19/X19n0353.xml
     old_id: X19n0353
-hash: sha256:fb0f2ab7b791f48353b032e7fc2cba6f598e2cb0d4bdf07e940418358a4d522a
+hash: sha256:f33bad0c4f804e17a11e7cb26cf3ea5a008ce3cb7d5b1bdb5531fbb6e6b91946
